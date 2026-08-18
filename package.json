@@ -11,5 +11,8 @@
     "react-native-image"
   ],
   "author": "chethann12793@gmail.com",
+  "dependencies": {
+    "prop-types": "^15.6.0"
+  },
   "license": "MIT"
 }
